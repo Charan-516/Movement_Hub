@@ -53,7 +53,6 @@ Whether you're a nonprofit, school, community group, or company, Open Volunteer 
 - Fixed volunteer counts on the public event listings.
 - Added transaction-based capacity protection to prevent   registrations from exceeding event limits.
 - Improved handling of confirmation email failures.
-
 ---
 
 ## Built With
