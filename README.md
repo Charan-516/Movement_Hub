@@ -8,7 +8,7 @@
 A modern, open-source volunteer event management platform built with Next.js, TypeScript, Prisma, PostgreSQL, and Tailwind CSS.
 </p>
 
-<p align="center">
+<p align="center"> 
 
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black)
